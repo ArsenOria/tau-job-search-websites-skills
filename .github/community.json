@@ -1,0 +1,166 @@
+{
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "independent": false,
+  "security": {
+    "mode": "email",
+    "address": "team@get-tau.com"
+  },
+  "python_unittest": true,
+  "project": "Tau - Job Opportunities Websites Claude Skills",
+  "sources": [
+    {
+      "name": "Tau",
+      "url": "https://get-tau.com",
+      "role": "Brand name, logo glyph and colors from the site header; product description."
+    },
+    {
+      "name": "Tau pricing",
+      "url": "https://get-tau.com/pricing",
+      "role": "Plan names and daily application limits quoted in the README."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Simple Icons",
+      "url": "https://simpleicons.org",
+      "role": "CC0 SVG data for the company logos in the preview; the marks belong to their owners and appear only as illustrations."
+    },
+    {
+      "name": "Tau LinkedIn Easy Apply automation",
+      "url": "https://get-tau.com/linkedin-easy-apply-automation",
+      "role": "Default approvals, optional Autopilot and LinkedIn account scope."
+    },
+    {
+      "name": "LinkedIn automated activity",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1341543",
+      "role": "Risk of account restrictions for automation."
+    },
+    {
+      "name": "LinkedIn job search filters",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a507441",
+      "role": "Public evidence for LinkedIn Jobs coverage or search route."
+    },
+    {
+      "name": "LinkedIn live keyword and location search",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst&location=United%20States",
+      "role": "Public evidence for LinkedIn Jobs coverage or search route."
+    },
+    {
+      "name": "Indeed country directory",
+      "url": "https://www.indeed.com/worldwide",
+      "role": "Public evidence for Indeed coverage or search route."
+    },
+    {
+      "name": "Indeed US live keyword and city search",
+      "url": "https://www.indeed.com/jobs?q=Data%20Analyst&l=Chicago%2C%20IL",
+      "role": "Public evidence for Indeed coverage or search route."
+    },
+    {
+      "name": "Indeed Canada live keyword and city search",
+      "url": "https://ca.indeed.com/jobs?q=Data%20Analyst&l=Toronto%2C%20ON",
+      "role": "Public evidence for Indeed coverage or search route."
+    },
+    {
+      "name": "Indeed UK live keyword and city search",
+      "url": "https://uk.indeed.com/jobs?q=Data%20Analyst&l=London",
+      "role": "Public evidence for Indeed coverage or search route."
+    },
+    {
+      "name": "Glassdoor live keyword search",
+      "url": "https://www.glassdoor.com/Job/jobs.htm?sc.keyword=Data%20Analyst&locT=C&locId=2887",
+      "role": "Public evidence for Glassdoor coverage or search route."
+    },
+    {
+      "name": "Dice job search guide",
+      "url": "https://www.dice.com/support/candidate/searching-for-jobs/jobs---searching-for-jobs-on-dice.html",
+      "role": "Public evidence for Dice coverage or search route."
+    },
+    {
+      "name": "Dice live role and city search",
+      "url": "https://www.dice.com/jobs?q=Data%20Analyst&location=Chicago%2C%20IL",
+      "role": "Public evidence for Dice coverage or search route."
+    },
+    {
+      "name": "Wellfound startup jobs",
+      "url": "https://wellfound.com/jobs",
+      "role": "Public evidence for Wellfound coverage or search route."
+    },
+    {
+      "name": "Wellfound US Data Analyst role page",
+      "url": "https://wellfound.com/role/l/data-analyst/united-states",
+      "role": "Public evidence for Wellfound coverage or search route."
+    },
+    {
+      "name": "Working Nomads location directory",
+      "url": "https://www.workingnomads.com/remote-jobs-by-location",
+      "role": "Public evidence for Working Nomads coverage or search route."
+    },
+    {
+      "name": "Y Combinator startup jobs",
+      "url": "https://www.ycombinator.com/jobs",
+      "role": "Public evidence for Y Combinator Jobs coverage or search route."
+    },
+    {
+      "name": "USAJOBS federal jobs",
+      "url": "https://www.usajobs.gov/",
+      "role": "Public evidence for USAJOBS coverage or search route."
+    },
+    {
+      "name": "USAJOBS students and recent graduates",
+      "url": "https://usajobshelp.opm.gov/hc/en-us/articles/52944351557267-Where-can-I-find-Pathways-Programs-jobs",
+      "role": "Public evidence for USAJOBS coverage or search route."
+    },
+    {
+      "name": "USAJOBS live keyword search",
+      "url": "https://www.usajobs.gov/Search/?k=Data%20Analyst",
+      "role": "Public evidence for USAJOBS coverage or search route."
+    },
+    {
+      "name": "Government of Canada Job Bank search",
+      "url": "https://www.jobbank.gc.ca/findajob",
+      "role": "Public evidence for Job Bank Canada coverage or search route."
+    },
+    {
+      "name": "Job Bank live role and Toronto search",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=Data%20Analyst&locationparam=22437&locationstring=Toronto%2C%20ON",
+      "role": "Public evidence for Job Bank Canada coverage or search route."
+    },
+    {
+      "name": "Reed UK jobs",
+      "url": "https://www.reed.co.uk/jobs",
+      "role": "Public evidence for Reed coverage or search route."
+    },
+    {
+      "name": "Reed Data Analyst jobs in London",
+      "url": "https://www.reed.co.uk/jobs/data-analyst-jobs-in-london",
+      "role": "Public evidence for Reed coverage or search route."
+    },
+    {
+      "name": "Experteer US career service",
+      "url": "https://us.experteer.com/",
+      "role": "Public evidence for Experteer coverage or search route."
+    },
+    {
+      "name": "Experteer executive recruiting scope",
+      "url": "https://us.experteer.com/recruiting/docs/help",
+      "role": "Public evidence for Experteer coverage or search route."
+    },
+    {
+      "name": "GOV.UK Find a Job service",
+      "url": "https://www.gov.uk/find-a-job",
+      "role": "Public evidence for Find a Job coverage or search route."
+    }
+  ],
+  "release_summary": [
+    "Add a sourced, local job board catalog and a job-board-picker skill.",
+    "Add multi-board-search-links with verified browser routes, labeled fallbacks and stable search keys.",
+    "Include offline fixtures, live skill checks and Tau workflow previews."
+  ]
+}

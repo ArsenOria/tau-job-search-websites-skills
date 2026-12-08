@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Give me search links for LinkedIn, Indeed and Glassdoor for a US data analyst search.",
+    "Turn this selected-boards JSON into bookmarks for my search.",
+    "Give these job-board search links stable deduplication keys."
+  ],
+  "should_not_trigger": [
+    "Choose four sites appropriate for my role and location.",
+    "Tailor my resume to a job description.",
+    "Apply to jobs that seem relevant on all boards."
+  ]
+}

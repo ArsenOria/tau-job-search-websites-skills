@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Which job search websites should I use for data analyst roles in the US?",
+    "I am after an entry-level role in Canada. Shortlist four job boards.",
+    "Where should an executive look for vacancies in Chicago?"
+  ],
+  "should_not_trigger": [
+    "Make links for these three job sites I already picked.",
+    "Can I work from Spain given this posting?",
+    "Find the exact ATS page for a company I named."
+  ]
+}

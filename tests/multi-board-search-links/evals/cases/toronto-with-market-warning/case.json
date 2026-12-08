@@ -1,0 +1,7 @@
+{
+  "script": "skills/multi-board-search-links/scripts/build_search_links.py",
+  "args": [
+    "brief.json"
+  ],
+  "expected": "expected.md"
+}

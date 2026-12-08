@@ -1,0 +1,10 @@
+{
+  "name": "tau-job-search-websites",
+  "description": "Pick job boards and generate verified search links from one local role and location brief.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/tau-job-search-websites-skills"
+}

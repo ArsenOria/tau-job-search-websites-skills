@@ -1,0 +1,127 @@
+{
+  "linkedin": {
+    "name": "LinkedIn Jobs", "category": "General", "markets": [], "fields": [], "levels": [],
+    "why": "Broad role coverage and location filters",
+    "browse": "https://www.linkedin.com/jobs/",
+    "search": {"kind": "query", "url": "https://www.linkedin.com/jobs/search/", "role": "keywords", "location": "location", "country_fallback": true},
+    "sources": [
+      ["LinkedIn job search filters", "https://www.linkedin.com/help/linkedin/answer/a507441"],
+      ["LinkedIn live keyword and location search", "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst&location=United%20States"]
+    ]
+  },
+  "indeed": {
+    "name": "Indeed", "category": "General", "markets": [], "fields": [], "levels": [],
+    "why": "Broad employer listings with verified search forms in three markets",
+    "browse": "https://www.indeed.com/worldwide",
+    "search": {"kind": "query", "urls": {"US": "https://www.indeed.com/jobs", "CA": "https://ca.indeed.com/jobs", "GB": "https://uk.indeed.com/jobs"}, "role": "q", "location": "l"},
+    "sources": [
+      ["Indeed country directory", "https://www.indeed.com/worldwide"],
+      ["Indeed US live keyword and city search", "https://www.indeed.com/jobs?q=Data%20Analyst&l=Chicago%2C%20IL"],
+      ["Indeed Canada live keyword and city search", "https://ca.indeed.com/jobs?q=Data%20Analyst&l=Toronto%2C%20ON"],
+      ["Indeed UK live keyword and city search", "https://uk.indeed.com/jobs?q=Data%20Analyst&l=London"]
+    ]
+  },
+  "glassdoor": {
+    "name": "Glassdoor", "category": "General", "markets": ["US"], "fields": [], "levels": [],
+    "why": "An additional US job board for comparing results across sources",
+    "browse": "https://www.glassdoor.com/Job/index.htm",
+    "search": {"kind": "query", "url": "https://www.glassdoor.com/Job/jobs.htm", "role": "sc.keyword"},
+    "sources": [
+      ["Glassdoor live keyword search", "https://www.glassdoor.com/Job/jobs.htm?sc.keyword=Data%20Analyst&locT=C&locId=2887"]
+    ]
+  },
+  "dice": {
+    "name": "Dice", "category": "Technology", "markets": ["US"], "fields": ["technology", "data"], "levels": [],
+    "why": "A technology board for technical roles and skills",
+    "browse": "https://www.dice.com/jobs",
+    "search": {"kind": "query", "url": "https://www.dice.com/jobs", "role": "q", "location": "location"},
+    "sources": [
+      ["Dice job search guide", "https://www.dice.com/support/candidate/searching-for-jobs/jobs---searching-for-jobs-on-dice.html"],
+      ["Dice live role and city search", "https://www.dice.com/jobs?q=Data%20Analyst&location=Chicago%2C%20IL"]
+    ]
+  },
+  "wellfound": {
+    "name": "Wellfound", "category": "Startup", "markets": [], "fields": ["technology", "data", "design", "marketing", "operations"], "levels": [],
+    "why": "A specialist search for roles at startups",
+    "browse": "https://wellfound.com/jobs",
+    "search": {"kind": "role_market_pages", "pages": {"data analyst|US": "https://wellfound.com/role/l/data-analyst/united-states"}},
+    "sources": [
+      ["Wellfound startup jobs", "https://wellfound.com/jobs"],
+      ["Wellfound US Data Analyst role page", "https://wellfound.com/role/l/data-analyst/united-states"]
+    ]
+  },
+  "working-nomads": {
+    "name": "Working Nomads", "category": "Remote", "markets": [], "fields": [], "levels": [],
+    "why": "Fully remote listings grouped by hiring location",
+    "browse": "https://www.workingnomads.com/remote-jobs-by-location",
+    "search": {"kind": "browse"},
+    "sources": [
+      ["Working Nomads location directory", "https://www.workingnomads.com/remote-jobs-by-location"]
+    ]
+  },
+  "y-combinator": {
+    "name": "Y Combinator Jobs", "category": "Startup", "markets": [], "fields": ["technology", "design", "operations"], "levels": [],
+    "why": "A startup board limited to Y Combinator companies",
+    "browse": "https://www.ycombinator.com/jobs",
+    "search": {"kind": "browse"},
+    "sources": [
+      ["Y Combinator startup jobs", "https://www.ycombinator.com/jobs"]
+    ]
+  },
+  "usajobs": {
+    "name": "USAJOBS", "category": "Government", "markets": ["US"], "fields": ["public-service"], "levels": ["internship", "entry"],
+    "why": "The official US federal job board, including student and graduate paths",
+    "browse": "https://www.usajobs.gov/",
+    "search": {"kind": "query", "url": "https://www.usajobs.gov/Search/", "role": "k"},
+    "sources": [
+      ["USAJOBS federal jobs", "https://www.usajobs.gov/"],
+      ["USAJOBS students and recent graduates", "https://usajobshelp.opm.gov/hc/en-us/articles/52944351557267-Where-can-I-find-Pathways-Programs-jobs"],
+      ["USAJOBS live keyword search", "https://www.usajobs.gov/Search/?k=Data%20Analyst"]
+    ]
+  },
+  "job-bank": {
+    "name": "Job Bank Canada", "category": "Public job service", "markets": ["CA"], "fields": [], "levels": [],
+    "why": "Canada's official job service with regional and occupation searches",
+    "browse": "https://www.jobbank.gc.ca/findajob",
+    "search": {
+      "kind": "query", "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch", "role": "searchstring",
+      "location_options": {
+        "toronto": {"locationparam": "22437", "locationstring": "Toronto, ON"},
+        "toronto, on": {"locationparam": "22437", "locationstring": "Toronto, ON"}
+      }
+    },
+    "sources": [
+      ["Government of Canada Job Bank search", "https://www.jobbank.gc.ca/findajob"],
+      ["Job Bank live role and Toronto search", "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=Data%20Analyst&locationparam=22437&locationstring=Toronto%2C%20ON"]
+    ]
+  },
+  "reed": {
+    "name": "Reed", "category": "Regional", "markets": ["GB"], "fields": [], "levels": [],
+    "why": "A UK board with a broad range of local vacancies",
+    "browse": "https://www.reed.co.uk/jobs",
+    "search": {"kind": "role_city_pages", "pages": {"data analyst|london": "https://www.reed.co.uk/jobs/data-analyst-jobs-in-london"}},
+    "sources": [
+      ["Reed UK jobs", "https://www.reed.co.uk/jobs"],
+      ["Reed Data Analyst jobs in London", "https://www.reed.co.uk/jobs/data-analyst-jobs-in-london"]
+    ]
+  },
+  "experteer": {
+    "name": "Experteer", "category": "Executive", "markets": ["US"], "fields": [], "levels": ["senior", "lead", "executive"],
+    "why": "An executive career service aimed at experienced professionals",
+    "browse": "https://us.experteer.com/",
+    "search": {"kind": "browse"},
+    "sources": [
+      ["Experteer US career service", "https://us.experteer.com/"],
+      ["Experteer executive recruiting scope", "https://us.experteer.com/recruiting/docs/help"]
+    ]
+  },
+  "find-a-job": {
+    "name": "Find a Job", "category": "Public job service", "markets": ["GB"], "fields": [], "levels": [],
+    "why": "A government-run vacancy service for England, Scotland and Wales",
+    "browse": "https://www.gov.uk/find-a-job",
+    "search": {"kind": "browse"},
+    "sources": [
+      ["GOV.UK Find a Job service", "https://www.gov.uk/find-a-job"]
+    ]
+  }
+}

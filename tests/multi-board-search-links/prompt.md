@@ -1,0 +1,1 @@
+Use the multi-board-search-links skill with selected-boards.json in the current folder. Run the skill's bundled Python script once and return its complete Markdown report verbatim. Return the report directly, without a code fence or introduction.

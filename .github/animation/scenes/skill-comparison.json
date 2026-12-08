@@ -1,0 +1,97 @@
+{
+  "id": "skill-comparison",
+  "title": "Job Opportunities Websites Claude Skills",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Where should I look for remote data analyst roles in Chicago? Build links for the boards you recommend.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "job-board-picker"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Working Nomads",
+          "right": "Remote",
+          "kind": "good"
+        },
+        {
+          "text": "Dice",
+          "right": "Technology",
+          "kind": "info"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "multi-board-search-links"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Indeed",
+          "right": "Role + location",
+          "kind": "good"
+        },
+        {
+          "text": "Glassdoor",
+          "right": "Role only",
+          "kind": "warn"
+        }
+      ]
+    }
+  ],
+  "left_footer": "You open the links and apply on each board.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Pro",
+  "resume": "Example_Analyst_Resume.pdf",
+  "daily_limit": 10,
+  "jobs": [
+    {
+      "title": "Data Analyst",
+      "company": "Stripe",
+      "where": "Chicago · Remote",
+      "score": 94,
+      "logo": "stripe"
+    },
+    {
+      "title": "Insights Analyst",
+      "company": "Spotify",
+      "where": "United States · Remote",
+      "score": 91,
+      "logo": "spotify"
+    },
+    {
+      "title": "Reporting Analyst",
+      "company": "Airbnb",
+      "where": "Chicago · Remote",
+      "score": 88,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_footer": "Applications go out from your own LinkedIn account.",
+  "evidence": "Four rows from examples/job-board-shortlist.md and examples/multi-board-links.md. Tau workflow and Pro plan limits checked at get-tau.com/linkedin-easy-apply-automation and get-tau.com/pricing, 2026-12-08. Jobs, scores and approvals are fictional.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Job Opportunities Websites Claude Skills",
+    "sub": "Pick job boards and open searches from one brief.",
+    "chips": [
+      "job-board-picker",
+      "multi-board-search-links"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "role": "Data Analyst",
+  "country": "US",
+  "location": "Chicago, IL",
+  "boards": [
+    "working-nomads",
+    "dice",
+    "glassdoor",
+    "wellfound",
+    "linkedin",
+    "indeed"
+  ]
+}

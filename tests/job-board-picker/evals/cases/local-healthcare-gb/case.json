@@ -1,0 +1,7 @@
+{
+  "script": "skills/job-board-picker/scripts/pick_job_boards.py",
+  "args": [
+    "brief.json"
+  ],
+  "expected": "expected.md"
+}

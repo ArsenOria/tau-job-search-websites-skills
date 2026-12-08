@@ -1,0 +1,14 @@
+{
+  "name": "tau-job-search-websites",
+  "owner": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "tau-job-search-websites",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Pick job boards and generate verified search links from one local role and location brief."
+    }
+  ]
+}
